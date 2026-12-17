@@ -1,0 +1,16 @@
+{
+  "effective_date": "2026-12-10",
+  "currency": "EGP",
+  "note": "Official Egyptian pump prices set by the automatic fuel pricing committee, in force from midnight 10 December 2026. The committee meets quarterly; the next meeting was reported for the end of March 2027, so these prices hold until then unless a new decision is announced.",
+  "sources": [
+    "https://www.youm7.com/story/2026/12/10/7650013",
+    "https://www.masrawy.com/fuel-prices",
+    "https://www.egypttelegraph.com/news/306136"
+  ],
+  "fuels": {
+    "95": { "label": "Petrol 95", "price_per_litre": 26.50 },
+    "92": { "label": "Petrol 92", "price_per_litre": 24.50 },
+    "80": { "label": "Petrol 80", "price_per_litre": 22.75 },
+    "diesel": { "label": "Diesel", "price_per_litre": 22.50 }
+  }
+}
